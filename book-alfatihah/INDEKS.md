@@ -3,6 +3,21 @@
 Dokumen indeks ini disusun berdasarkan pembacaan menyeluruh terhadap berkas [Tafsir Surah Al-Fatihah.pdf](file:///Users/kube/lab/book-alfatihah/Tafsir%20Surah%20Al-Fatihah.pdf). Setiap entri merujuk pada **Halaman Buku (Hal.)** yang tercetak dan **Halaman PDF (PDF)** agar navigasi tetap akurat.
 
 ---
+Isi utama INDEKS.md:
+
+  1. Identitas & Peta Halaman: Konversi lengkap Hal. Buku 1–80 ke PDF 1–46 (format
+  2-up, termasuk pindaian ganda Hal. 24–25 di PDF 16–17 dan koreksi pergeseran 1
+  halaman pada Daftar Isi asli).
+  2. Daftar Isi Terstruktur: Rangkuman tiap bagian, 9 nama Al-Fatihah, 7 pilar
+  terkabulnya doa, 17 tujuan surah, dan tafsir ayat per ayat.
+  3. Indeks Topik & Konsep Kunci: Rujukan silang tema utama (suluk, evolusi,
+  Jabariyah-Qadariyah, Dr. Freud, kenabian dzilli/baruzi/tabi', kaffarah,
+  reinkarnasi, Maqam Mahmud).
+  4. Indeks Logat Arab: Penjelasan leksikal dan terminologis kata kunci dalam surah.
+  5. Indeks Rujukan: Daftar kutipan ayat Al-Qur'an, hadis, Bibel (Kenyataan Yahya &
+  Ulangan), tokoh, dan kitab rujukan.
+
+---
 
 ## 1. Identitas & Catatan Bibliografis
 
